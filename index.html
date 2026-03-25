@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f5f1" />
+    <meta
+      name="description"
+      content="Confirmação de presença (RSVP) do casamento."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind via CDN (sem build/config extra) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              wedding: {
+                ivory: "#F8F5F1",
+                sand: "#E9DFD2",
+                rose: "#D9A7A7",
+                gold: "#B59A5B",
+                ink: "#1F1B16",
+              },
+            },
+            boxShadow: {
+              soft: "0 18px 60px rgba(31, 27, 22, 0.10)",
+            },
+          },
+        },
+      };
+    </script>
+
+    <title>RSVP | Casamento</title>
+  </head>
+  <body class="bg-wedding-ivory text-wedding-ink antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+# Dependências e build
+node_modules
+dist
+
+# Logs e ambiente
+*.log
+.env
+.env.*
+!.env.example
+
+# Editor / SO
+.DS_Store
+Thumbs.db
+*.local
+
+# IDE
+.idea
+.vscode/*
+!.vscode/extensions.json
